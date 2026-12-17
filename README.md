@@ -1,8 +1,6 @@
 # Blender-iPad-Snap-Haptics
 Apple Pencil Pro haptic feedback for Blender on iPad
 
-# Blender-iPad-Snap-Haptics
-
 ## About
 
 I asked ChatGPT AI to create this add-on to enable haptic feedback on Apple Pencils that support haptics in the following Blender app for iPad:
